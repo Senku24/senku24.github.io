@@ -40,6 +40,6 @@ Choose Settings > Export data to save your tasks, ideas and day history to a fil
 
 ## How do I delete everything?
 
-Choose Settings > Delete all data and confirm. Leave iCloud sync on if you want to remove the iCloud copy too. Deleting the app alone leaves that copy in place. You can remove it in iOS Settings > iCloud storage.
+Choose Settings > Delete all data and confirm. This permanently deletes your tasks, ideas and history, resets your usual hours and Merv’s tone, and returns to your device’s time zone. Leave iCloud sync on to apply these changes to iCloud and your synced devices too. Your reminder settings stay the same. To clear your chosen apps and focus hours, also choose Settings > Reset app blocking on your iPhone. Deleting the app alone leaves that copy in place. You can remove it in iOS Settings > iCloud storage.
 
 Still need help? Write to nixonpaul.dev@gmail.com.

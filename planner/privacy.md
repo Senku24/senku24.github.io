@@ -1,12 +1,12 @@
 # Prove Me Wrong privacy policy
 
-Effective date: 26 December 2026
+Effective date: 27 December 2026
 
-Prove Me Wrong stores your tasks, ideas, day history, day hours and roast level on your device. The app has no account system or server. It contains no analytics, ads, tracking or third-party code.
+Prove Me Wrong stores your tasks, ideas, day history, day hours, time zone and roast level on your device. The app has no account system or server. It contains no analytics, ads, tracking or third-party code.
 
 ## Sync and Apple Watch
 
-If you turn on iCloud sync, your tasks, ideas, day history, hours and roast level sync through your private iCloud database. The developer cannot read that database.
+If you turn on iCloud sync, your tasks, ideas, day history, hours, time zone and roast level sync through your private iCloud database. The developer cannot read that database.
 
 A paired Apple Watch receives today’s list directly from your iPhone.
 
@@ -22,9 +22,11 @@ Reminders are local notifications on your device.
 
 ## Export and deletion
 
-Choose Settings > Export data to save a copy of your tasks, ideas and day history.
+Choose Settings > Export data to save a copy of your tasks, ideas, day history and usual hours.
 
-Choose Settings > Delete all data to remove your data from the device. If iCloud sync is on, this also removes the iCloud copy.
+Choose Settings > Delete all data to permanently delete your tasks, ideas and day history. Your usual hours and Merv’s tone return to their defaults, and the planner follows your device’s time zone again. If iCloud sync is on, these changes also apply to your iCloud copy and synced devices.
+
+Your device’s own settings, including reminders, stay the same. Your chosen apps and focus hours stay on your iPhone. To clear them and remove app blocks, choose Settings > Reset app blocking on your iPhone.
 
 Deleting the app alone leaves any iCloud copy in place. You can remove that copy in iOS Settings > iCloud storage.
 
