@@ -10,7 +10,7 @@ Open Prove Me Wrong on your iPhone with your paired Apple Watch nearby. The watc
 
 ## Why aren’t my apps blocked, or why are they still blocked?
 
-Blocking works on iPhone only. In Focus, check Screen Time access, tap Choose apps and make sure a session is running. A 15-minute break lets you use one selected app until the break or session ends.
+Blocking works on iPhone only. In Focus, check Screen Time access, tap Choose apps and make sure a session is running. A break lets you use just one app for 1 to 30 minutes. The others stay blocked. If you started focus yourself, the timer pauses. When your break ends, the app is blocked again. Tap Start focus again to use the time you had left, or End focus to lift the blocks. If you do neither, blocking ends by itself once that much time has passed. Scheduled focus hours stay the same, and a break ends no later than they do. Screen Time can take a little longer to apply a change.
 
 If a block sticks, tap End focus. To reset protection, go to Settings > Reset app blocking. This clears the app’s blocks and stops the focus schedule. Your plans stay put.
 
